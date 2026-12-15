@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms &amp; Conditions | Advocate Alok Kumar Gurha</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --bg-dark: #070b14;
+            --navy: #0f172a;
+            --indigo: #312e81;
+            --gold: #f59e0b;
+            --gold-light: #fde68a;
+            --emerald: #10b981;
+            --sky: #0284c7;
+            --rose: #e11d48;
+            --violet: #7c3aed;
+            --surface: #ffffff;
+            --page-bg: #f3f6fb;
+            --text-main: #1e293b;
+            --text-soft: #475569;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--page-bg);
+            background-image:
+                radial-gradient(at 0% 0%, rgba(29, 78, 216, 0.08) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(245, 158, 11, 0.09) 0px, transparent 50%);
+            color: var(--text-main);
+            line-height: 1.75;
+        }
+
+        /* Navbar */
+        header {
+            background: rgba(7, 11, 20, 0.96);
+            backdrop-filter: blur(10px);
+            padding: 1.15rem 2rem;
+            border-bottom: 2px solid var(--gold);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+        }
+
+        .nav-wrap {
+            max-width: 1060px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: #ffffff;
+            font-family: 'Cinzel', serif;
+            font-weight: 700;
+            font-size: 1.35rem;
+        }
+
+        .brand-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, #f59e0b, #b45309);
+            color: #070b14;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            box-shadow: 0 4px 12px rgba(245, 158, 11, 0.4);
+        }
+
+        .brand span {
+            color: #fbbf24;
+        }
+
+        .nav-actions {
+            display: flex;
+            gap: 0.75rem;
+            align-items: center;
+        }
+
+        .btn-outline {
+            color: #e2e8f0;
+            text-decoration: none;
+            font-size: 0.88rem;
+            font-weight: 600;
+            padding: 0.5rem 1rem;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 8px;
+            transition: all 0.25s ease;
+        }
+
+        .btn-outline:hover {
+            border-color: var(--gold);
+            color: var(--gold);
+        }
+
+        .btn-gold {
+            background: linear-gradient(135deg, #fbbf24, #d97706);
+            color: #070b14;
+            text-decoration: none;
+            font-size: 0.88rem;
+            font-weight: 700;
+            padding: 0.55rem 1.2rem;
+            border-radius: 8px;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);
+            transition: transform 0.2s ease;
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #070b14 0%, #172554 55%, #1e1b4b 100%);
+            color: #ffffff;
+            padding: 3.8rem 1.5rem 5.5rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '\f0e3';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            right: 8%;
+            top: 50%;
+            transform: translateY(-50%) rotate(-15deg);
+            font-size: 13rem;
+            color: rgba(255, 255, 255, 0.03);
+            pointer-events: none;
+        }
+
+        .pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(16, 185, 129, 0.15);
+            border: 1px solid rgba(16, 185, 129, 0.4);
+            color: #6ee7b7;
+            padding: 0.35rem 1rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+
+        .hero h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 2.6rem;
+            font-weight: 800;
+            margin-bottom: 0.75rem;
+            background: linear-gradient(90deg, #ffffff 20%, #fde68a 80%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .meta-bar {
+            display: inline-flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.25rem;
+            background: rgba(255, 255, 255, 0.07);
+            padding: 0.6rem 1.4rem;
+            border-radius: 50px;
+            font-size: 0.88rem;
+            color: #cbd5e1;
+            margin-top: 0.5rem;
+        }
+
+        .meta-bar span i {
+            color: var(--gold);
+            margin-right: 0.4rem;
+        }
+
+        /* Main Card Container */
+        main {
+            max-width: 940px;
+            margin: -3.2rem auto 3.5rem;
+            padding: 0 1.25rem;
+            position: relative;
+            z-index: 10;
+        }
+
+        /* BCI Alert Banner */
+        .bci-banner {
+            background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+            border: 1px solid #fcd34d;
+            border-left: 6px solid #d97706;
+            border-radius: 14px;
+            padding: 1.5rem 1.75rem;
+            margin-bottom: 1.75rem;
+            box-shadow: 0 10px 25px rgba(217, 119, 6, 0.12);
+            display: flex;
+            gap: 1.1rem;
+            align-items: flex-start;
+        }
+
+        .bci-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            background: #d97706;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .bci-banner h3 {
+            color: #92400e;
+            font-size: 1.05rem;
+            margin-bottom: 0.35rem;
+        }
+
+        .bci-banner p {
+            color: #78350f;
+            font-size: 0.94rem;
+            margin: 0;
+        }
+
+        /* Term Cards */
+        .clause-card {
+            background: var(--surface);
+            border-radius: 14px;
+            padding: 1.75rem 2rem;
+            margin-bottom: 1.35rem;
+            box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+            border: 1px solid #e2e8f0;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .clause-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1);
+        }
+
+        .clause-card::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 5px;
+        }
+
+        .c-blue::before { background: linear-gradient(180deg, #0284c7, #1d4ed8); }
+        .c-emerald::before { background: linear-gradient(180deg, #10b981, #047857); }
+        .c-gold::before { background: linear-gradient(180deg, #f59e0b, #b45309); }
+        .c-violet::before { background: linear-gradient(180deg, #8b5cf6, #5b21b6); }
+        .c-rose::before { background: linear-gradient(180deg, #f43f5e, #be123c); }
+
+        .clause-header {
+            display: flex;
+            align-items: center;
+            gap: 0.85rem;
+            margin-bottom: 0.85rem;
+        }
+
+        .clause-badge {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+
+        .bg-blue { background: linear-gradient(135deg, #0284c7, #1d4ed8); }
+        .bg-emerald { background: linear-gradient(135deg, #10b981, #047857); }
+        .bg-gold { background: linear-gradient(135deg, #f59e0b, #b45309); }
+        .bg-violet { background: linear-gradient(135deg, #8b5cf6, #5b21b6); }
+        .bg-rose { background: linear-gradient(135deg, #f43f5e, #be123c); }
+
+        .clause-header h2 {
+            font-size: 1.2rem;
+            color: var(--navy);
+            font-weight: 700;
+        }
+
+        .clause-card p {
+            color: var(--text-soft);
+            font-size: 0.96rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .clause-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .clause-card strong {
+            color: var(--navy);
+        }
+
+        /* Jurisdiction Box */
+        .jurisdiction-box {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #ffffff;
+            border-radius: 14px;
+            padding: 1.85rem 2rem;
+            margin-top: 1.75rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1.25rem;
+            border-bottom: 4px solid var(--gold);
+        }
+
+        .jurisdiction-box h3 {
+            color: #fbbf24;
+            font-family: 'Cinzel', serif;
+            font-size: 1.2rem;
+            margin-bottom: 0.35rem;
+        }
+
+        .jurisdiction-box p {
+            color: #cbd5e1;
+            font-size: 0.93rem;
+            max-width: 600px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--bg-dark);
+            color: #94a3b8;
+            text-align: center;
+            padding: 2rem 1.5rem;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #fbbf24;
+            text-decoration: none;
+            margin: 0 0.65rem;
+            font-weight: 600;
+        }
+
+        footer a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 650px) {
+            .hero h1 { font-size: 1.9rem; }
+            .bci-banner { flex-direction: column; }
+            .clause-card { padding: 1.4rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-wrap">
+            <a href="index.html" class="brand">
+                <div class="brand-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+                <div>Advocate <span>Alok Kumar Gurha</span></div>
+            </a>
+            <div class="nav-actions">
+                <a href="privacy-policy.html" class="btn-outline">Privacy Policy</a>
+                <a href="index.html" class="btn-gold"><i class="fa-solid fa-house"></i> Home</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="pill"><i class="fa-solid fa-gavel"></i> Official Website Terms</div>
+        <h1>Terms &amp; Conditions</h1>
+        <div class="meta-bar">
+            <span><i class="fa-solid fa-calendar-check"></i> Updated: December 2026</span>
+            <span><i class="fa-solid fa-location-dot"></i> Kanpur Nagar, Uttar Pradesh</span>
+            <span><i class="fa-solid fa-landmark"></i> Bar Council Compliant</span>
+        </div>
+    </section>
+
+    <main>
+        <!-- BCI Rule 36 Box -->
+        <div class="bci-banner">
+            <div class="bci-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+            <div>
+                <h3>Bar Council of India (Rule 36) Mandatory Disclaimer</h3>
+                <p>Under the rules of the Bar Council of India, advocates are prohibited from soliciting work or advertising. By accessing <strong>satyashuj.github.io/advocate-alok-kumar-gurha</strong>, you confirm that you are seeking information about Advocate Alok Kumar Gurha of your own free will and that there has been no solicitation, invitation, or inducement of any kind from the Advocate or his chamber.</p>
+            </div>
+        </div>
+
+        <!-- Clause 1 -->
+        <div class="clause-card c-blue">
+            <div class="clause-header">
+                <div class="clause-badge bg-blue"><i class="fa-solid fa-file-signature"></i></div>
+                <h2>1. Acceptance of Website Terms</h2>
+            </div>
+            <p>By visiting, browsing, or using any resources on this website, you acknowledge that you have read, understood, and agreed to be bound by these Terms &amp; Conditions along with our <a href="privacy-policy.html" style="color:#0284c7; font-weight:600;">Privacy Policy</a>. If you do not agree with these terms, please exit the website immediately.</p>
+        </div>
+
+        <!-- Clause 2 -->
+        <div class="clause-card c-emerald">
+            <div class="clause-header">
+                <div class="clause-badge bg-emerald"><i class="fa-solid fa-book-bookmark"></i></div>
+                <h2>2. Informational Purpose Only — Not Legal Advice</h2>
+            </div>
+            <p>All materials, practice area descriptions, legal updates, and chamber details displayed on this portal are meant strictly for <strong>general informational awareness</strong>. Nothing published here constitutes a formal legal opinion or professional legal advice.</p>
+            <p>Laws and judicial precedents change frequently; visitors should not act or refrain from acting based on website content without consulting a qualified advocate regarding their specific facts.</p>
+        </div>
+
+        <!-- Clause 3 -->
+        <div class="clause-card c-gold">
+            <div class="clause-header">
+                <div class="clause-badge bg-gold"><i class="fa-solid fa-user-shield"></i></div>
+                <h2>3. No Advocate–Client Relationship</h2>
+            </div>
+            <p>Accessing this website, downloading forms/information, or sending an inquiry via phone, WhatsApp, or email does <strong>not</strong> create an Advocate–Client relationship with Advocate Alok Kumar Gurha.</p>
+            <p>A formal professional relationship is established only after a personal consultation, conflict-of-interest verification, and execution of a signed <em>Vakalatnama</em> or written engagement letter.</p>
+        </div>
+
+        <!-- Clause 4 -->
+        <div class="clause-card c-violet">
+            <div class="clause-header">
+                <div class="clause-badge bg-violet"><i class="fa-solid fa-copyright"></i></div>
+                <h2>4. Intellectual Property &amp; External Portals</h2>
+            </div>
+            <p>All original text, design elements, graphics, and chamber branding on this website are the intellectual property of <strong>Advocate Alok Kumar Gurha</strong>. Unauthorized copying, scraping, or commercial reuse is strictly prohibited.</p>
+            <p>Links to external judicial portals (such as <strong>eCourts</strong>, <strong>Allahabad High Court</strong>, or <strong>India Code</strong>) are provided solely for user convenience, and we hold no responsibility for third-party content or uptime.</p>
+        </div>
+
+        <!-- Clause 5 -->
+        <div class="clause-card c-rose">
+            <div class="clause-header">
+                <div class="clause-badge bg-rose"><i class="fa-solid fa-scale-unbalanced"></i></div>
+                <h2>5. Limitation of Liability</h2>
+            </div>
+            <p>While reasonable care is taken to keep chamber details accurate and up to date, Advocate Alok Kumar Gurha makes no express or implied warranties regarding completeness or accuracy and shall not be liable for any direct, indirect, or consequential loss arising from the use of this website.</p>
+        </div>
+
+        <!-- Jurisdiction Card -->
+        <div class="jurisdiction-box">
+            <div>
+                <h3><i class="fa-solid fa-landmark-dome"></i> Governing Law &amp; Court Jurisdiction</h3>
+                <p>These Terms &amp; Conditions are governed by the laws of India. Any dispute arising out of the use of this website shall be subject to the exclusive jurisdiction of the competent courts in <strong>Kanpur Nagar, Uttar Pradesh</strong>.</p>
+            </div>
+            <a href="index.html" class="btn-gold"><i class="fa-solid fa-arrow-left"></i> Return to Chamber</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Advocate Alok Kumar Gurha &bull; District &amp; Sessions Court, Kanpur Nagar</p>
+        <p style="margin-top: 0.6rem;">
+            <a href="index.html">Home</a> | 
+            <a href="privacy-policy.html">Privacy Policy</a> | 
+            <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+        </p>
+    </footer>
+
+</body>
+</html>
