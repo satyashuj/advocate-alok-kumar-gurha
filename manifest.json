@@ -1,0 +1,23 @@
+{
+  "name": "Advocate Alok Kumar Gurha - Legal Consultant Kanpur",
+  "short_name": "Adv. Alok Gurha",
+  "description": "Senior Advocate at Civil Court, Kanpur Nagar with 28+ years of experience in Civil, Criminal, Property & Family Law.",
+  "start_url": "/advocate-alok-kumar-gurha/",
+  "scope": "/advocate-alok-kumar-gurha/",
+  "display": "standalone",
+  "background_color": "#081b33",
+  "theme_color": "#081b33",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "images/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
