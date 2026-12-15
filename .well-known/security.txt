@@ -1,0 +1,5 @@
+Contact: tel:+91-9935366740
+Contact: https://satyashuj.github.io/advocate-alok-kumar-gurha/contact.html
+Preferred-Languages: en, hi
+Canonical: https://satyashuj.github.io/advocate-alok-kumar-gurha/.well-known/security.txt
+Expires: 2027-12-31T23:59:59.000Z
