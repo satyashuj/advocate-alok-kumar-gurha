@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms &amp; Conditions | Advocate Alok Kumar Gurha</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary: #0f172a;
+            --royal-blue: #1d4ed8;
+            --accent: #d97706;
+            --gold: #f59e0b;
+            --teal: #0d9488;
+            --text-dark: #1e293b;
+            --bg-gradient: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: var(--bg-gradient);
+            color: var(--text-dark);
+            line-height: 1.75;
+            min-height: 100vh;
+        }
+
+        header {
+            background: linear-gradient(90deg, #090d16 0%, #0f172a 50%, #1e293b 100%);
+            color: var(--white);
+            padding: 1.25rem 2rem;
+            border-bottom: 3px solid var(--gold);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+        }
+
+        .nav-container {
+            max-width: 1050px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .brand {
+            font-family: 'Cinzel', serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--white);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+
+        .brand i {
+            color: var(--gold);
+            font-size: 1.5rem;
+        }
+
+        .brand span {
+            background: linear-gradient(90deg, #fbbf24, #f59e0b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .back-link {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            color: #0f172a;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 700;
+            padding: 0.55rem 1.2rem;
+            border-radius: 50px;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            box-shadow: 0 4px 12px rgba(245, 158, 11, 0.35);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .back-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(245, 158, 11, 0.5);
+        }
+
+        .hero-banner {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #0f172a 100%);
+            color: var(--white);
+            text-align: center;
+            padding: 3.5rem 1.5rem 5rem;
+            position: relative;
+        }
+
+        .hero-banner::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #0d9488, #f59e0b, #3b82f6);
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(245, 158, 11, 0.15);
+            border: 1px solid var(--gold);
+            color: #fbbf24;
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 0.35rem 1rem;
+            border-radius: 50px;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .hero-banner h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 2.5rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .hero-banner p {
+            color: #cbd5e1;
+            font-size: 0.95rem;
+        }
+
+        main {
+            max-width: 920px;
+            margin: -3rem auto 3rem;
+            background: var(--white);
+            padding: 2.5rem 3rem;
+            border-radius: 16px;
+            box-shadow: 0 15px 35px rgba(15, 23, 42, 0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        .bci-notice {
+            background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+            border-left: 5px solid var(--accent);
+            padding: 1.35rem 1.5rem;
+            border-radius: 0 12px 12px 0;
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+            color: #78350f;
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.1);
+        }
+
+        .bci-notice strong {
+            color: #92400e;
+            display: block;
+            margin-bottom: 0.35rem;
+            font-size: 1rem;
+        }
+
+        .section-block {
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px dashed #e2e8f0;
+        }
+
+        .section-block:last-of-type {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 0.85rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        h2 .icon-box {
+            width: 36px;
+            height: 36px;
+            border-radius: 8px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            color: var(--white);
+            flex-shrink: 0;
+        }
+
+        .icon-blue { background: linear-gradient(135deg, #2563eb, #1d4ed8); }
+        .icon-gold { background: linear-gradient(135deg, #f59e0b, #d97706); }
+        .icon-teal { background: linear-gradient(135deg, #14b8a6, #0d9488); }
+        .icon-purple { background: linear-gradient(135deg, #8b5cf6, #6d28d9); }
+        .icon-rose { background: linear-gradient(135deg, #f43f5e, #e11d48); }
+
+        p {
+            margin-bottom: 0.9rem;
+            color: var(--text-dark);
+            font-size: 0.97rem;
+        }
+
+        footer {
+            background: #090d16;
+            color: #94a3b8;
+            text-align: center;
+            padding: 2rem 1.5rem;
+            font-size: 0.9rem;
+            border-top: 2px solid #1e293b;
+        }
+
+        footer a {
+            color: #fbbf24;
+            text-decoration: none;
+            margin: 0 0.6rem;
+            font-weight: 500;
+        }
+
+        footer a:hover {
+            color: var(--white);
+            text-decoration: underline;
+        }
+
+        @media (max-width: 650px) {
+            .hero-banner h1 { font-size: 1.85rem; }
+            main {
+                margin: -2rem 1rem 2rem;
+                padding: 1.75rem 1.35rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="brand">
+                <i class="fa-solid fa-scale-balanced"></i>
+                <div>Advocate <span>Alok Kumar Gurha</span></div>
+            </a>
+            <a href="index.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to Home</a>
+        </div>
+    </header>
+
+    <section class="hero-banner">
+        <span class="badge"><i class="fa-solid fa-file-contract"></i> Legal Disclaimer &amp; Rules</span>
+        <h1>Terms &amp; Conditions</h1>
+        <p>Effective Date: December 2026 &bull; Jurisdiction: Kanpur Nagar, Uttar Pradesh, India</p>
+    </section>
+
+    <main>
+        <div class="bci-notice">
+            <strong><i class="fa-solid fa-circle-exclamation"></i> Bar Council of India (Rule 36) Compliance Notice:</strong>
+            Under the rules of the Bar Council of India, advocates are prohibited from soliciting work or advertising. By accessing this website, you acknowledge that you are seeking information about Advocate Alok Kumar Gurha of your own accord and that there has been no form of solicitation, invitation, or inducement of any sort whatsoever from the Advocate or his chamber.
+        </div>
+
+        <div class="section-block">
+            <h2><span class="icon-box icon-blue"><i class="fa-solid fa-check-double"></i></span> 1. Acceptance of Terms</h2>
+            <p>By accessing and browsing the website of <strong>Advocate Alok Kumar Gurha</strong> (<code>satyashuj.github.io/advocate-alok-kumar-gurha</code>), you agree to comply with and be bound by these Terms &amp; Conditions. If you do not agree with any part of these terms, please discontinue use of this website immediately.</p>
+        </div>
+
+        <div class="section-block">
+            <h2><span class="icon-box icon-teal"><i class="fa-solid fa-book-open"></i></span> 2. Informational Purpose Only (No Legal Advice)</h2>
+            <p>The content provided on this website—including practice areas, general legal information, articles, or chamber details—is strictly for general informational purposes. Nothing on this website constitutes formal legal advice or a legal opinion. You should not act or refrain from acting on the basis of any content included on this site without seeking formal legal counsel tailored to your specific facts.</p>
+        </div>
+
+        <div class="section-block">
+            <h2><span class="icon-box icon-gold"><i class="fa-solid fa-handshake-slash"></i></span> 3. No Advocate-Client Relationship</h2>
+            <p>Viewing this website, downloading any information, or communicating with the chamber via email, telephone, or online forms does <strong>not</strong> create an Advocate-Client relationship between you and Advocate Alok Kumar Gurha. An Advocate-Client relationship is established only after a formal consultation, conflict check, and execution of a formal engagement/<em>Vakalatnama</em>.</p>
+        </div>
+
+        <div class="section-block">
+            <h2><span class="icon-box icon-purple"><i class="fa-solid fa-copyright"></i></span> 4. Intellectual Property &amp; Liability</h2>
+            <p>All text, layout, graphics, and content displayed on this website are the intellectual property of Advocate Alok Kumar Gurha. While every effort is made to ensure accuracy, the chamber makes no warranties regarding completeness and shall not be liable for any direct or indirect loss arising from reliance upon this website.</p>
+        </div>
+
+        <div class="section-block">
+            <h2><span class="icon-box icon-rose"><i class="fa-solid fa-landmark"></i></span> 5. Governing Law &amp; Jurisdiction</h2>
+            <p>These Terms &amp; Conditions shall be governed by and construed in accordance with the laws of India. Any disputes arising out of or relating to the use of this website shall be subject to the exclusive jurisdiction of the competent courts in <strong>Kanpur Nagar, Uttar Pradesh</strong>.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Advocate Alok Kumar Gurha. All Rights Reserved.</p>
+        <p style="margin-top: 0.6rem;">
+            <a href="index.html">Home</a> | 
+            <a href="privacy-policy.html">Privacy Policy</a> | 
+            <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+        </p>
+    </footer>
+
+</body>
+</html>
