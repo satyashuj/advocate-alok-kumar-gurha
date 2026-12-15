@@ -1,0 +1,60 @@
+# =====================================================================
+# robots.txt for Advocate Alok Kumar Gurha
+# Website: https://satyashuj.github.io/advocate-alok-kumar-gurha/
+# Location: Civil Court, Kanpur Nagar, Uttar Pradesh, India
+# =====================================================================
+
+# 1. Default Rules for All Search Engine Crawlers
+User-agent: *
+Allow: /
+Allow: /css/
+Allow: /js/
+Allow: /images/
+
+# Block hidden repository or config files if any
+Disallow: /.git/
+Disallow: /.github/
+Disallow: /*.json$
+Disallow: /*.md$
+
+# 2. Explicit Priority Access for Major Search Engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /images/
+
+User-agent: Bingbot
+Allow: /
+
+# 3. AI Search & Answer Engine Bots (For AI Recommendations)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# 4. Block Aggressive / Junk SEO Scrapers (Save Crawl Budget)
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+# 5. XML Sitemap Location
+Sitemap: https://satyashuj.github.io/advocate-alok-kumar-gurha/sitemap.xml
