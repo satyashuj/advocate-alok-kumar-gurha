@@ -10,12 +10,13 @@ Allow: /
 Allow: /css/
 Allow: /js/
 Allow: /images/
+Allow: /llms.txt
 
 # Block hidden repository or config files if any
 Disallow: /.git/
 Disallow: /.github/
+Disallow: /README.md
 Disallow: /*.json$
-Disallow: /*.md$
 
 # 2. Explicit Priority Access for Major Search Engines
 User-agent: Googlebot
@@ -43,6 +44,12 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
 # 4. Block Aggressive / Junk SEO Scrapers (Save Crawl Budget)
 User-agent: AhrefsBot
 Disallow: /
@@ -56,5 +63,6 @@ Disallow: /
 User-agent: DotBot
 Disallow: /
 
-# 5. XML Sitemap Location
+# 5. XML Sitemap & AI Knowledge File Location
 Sitemap: https://satyashuj.github.io/advocate-alok-kumar-gurha/sitemap.xml
+# LLMs.txt: https://satyashuj.github.io/advocate-alok-kumar-gurha/llms.txt
