@@ -1,0 +1,15 @@
+/* TEAM */
+Advocate: Alok Kumar Gurha
+Role: Senior Legal Consultant & Trial Advocate
+Court: Civil Court, Kanpur Nagar, Uttar Pradesh, India
+Contact: +91-9935366740
+
+/* DEVELOPER */
+Developer: Satyanshu Saxena
+GitHub: https://github.com/satyashuj
+Location: Kanpur, Uttar Pradesh, India
+
+/* SITE */
+Last update: 2026/12/15
+Language: English / Hindi
+Standards: HTML5, CSS3, JavaScript, Schema.org JSON-LD, LLMs.txt
